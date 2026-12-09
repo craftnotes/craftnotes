@@ -60,7 +60,7 @@ Guides to modern AI, machine learning, LLMs, and practical data analysis.
 Modern digital competencies for creators, marketers, analysts, and online professionals.
 
 - **Learn SEO** – Ranking content and understanding search systems.  
-- **Learn Digital Marketing** – Channels, analytics, funnels, audience growth.  
+- **[Learn Digital Marketing](paths/digital-marketing.md)** – Channels, analytics, funnels, audience growth.
 - **Learn Analytics** – Measure performance and make data-driven decisions.  
 - **Learn Content Creation** – Writing, publishing, media strategy.  
 - **Learn UX Writing** – Microcopy, clarity, and user-centered communication.  
